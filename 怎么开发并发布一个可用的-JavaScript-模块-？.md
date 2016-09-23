@@ -24,8 +24,8 @@ Javascript 那么流行，作为一个前端开发者，或者前端入门者，
 1. 注意**完善的 README.md** 文档，可以文档先行，这样可以在写代码之前想好你这个模块的 API 方法等。
 2. 可以尝试先写 testcase（测试先行），当然不强制，提前写 case，无法运行测试其实也挺耗时的。
 3. 注意整理代码结构，对于 js 模块代码，一般是:
-![clipboard.png](https://segmentfault.com/img/bVDtNI)
 
+    ![clipboard.png](https://segmentfault.com/img/bVDtNI)
 
  - package.json 是 npm 模块相关的配置；
  - glupfile.js 是 glup 的配置文件，我这里主要用来压缩代码；
